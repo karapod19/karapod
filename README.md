@@ -1,3 +1,4 @@
+<img width="340" height="343" alt="codewella_icon" src="https://github.com/user-attachments/assets/e9ee1bfa-ff96-4f52-ab44-5a904a6e6b95" />
 # karapod
 Hi, I am Karapod 19.
 A passionate IBM Fullstack Software Developer Professional combining creative design skills with logical infrastructure engineering to bridge the gap between user experience and complex data processing.
